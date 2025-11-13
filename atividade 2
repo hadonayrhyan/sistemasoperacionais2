@@ -1,0 +1,43 @@
+Hadonay Rhyan Rodrigues Carlos 
+Engenharia de Software - Segundo Período 
+
+
+Transformando Mainframes em Servidores de Rede
+
+01 - Por que uma empresa desejaria converter seu mainframe em um servidor de rede? Quais são os benefícios para a empresa?
+
+Uma empresa pode optar por transformar seu mainframe em um servidor de rede para atualizar sua infraestrutura tecnológica, tornando seus sistemas mais acessíveis tanto internamente quanto pela internet. Os principais benefícios incluem: melhoria na acessibilidade dos dados, redução de gastos operacionais, maior integração com outras plataformas, aumento da segurança e confiabilidade, além de facilidade para expandir ou adaptar o sistema conforme necessário.
+
+⸻
+
+02 - O que uma empresa precisa fazer para tornar seus bancos de dados e aplicações baseados em computadores centrais, acessíveis a funcionários e clientes que possuem navegadores de rede?
+
+Para disponibilizar seus sistemas baseados em mainframes via navegador, a empresa deve criar interfaces web que permitam a interação dos usuários com as aplicações. É necessário utilizar ferramentas como middlewares ou servidores de aplicação que conectem o mainframe à web e transformem os dados em formatos compatíveis. Além disso, é essencial implementar protocolos de segurança, como autenticação e autorização, e adaptar os sistemas legados para funcionar como serviços acessíveis pela rede, garantindo rapidez e proteção no acesso.
+
+⸻
+
+03 - Quando uma empresa deve utilizar um mainframe como servidor de rede em vez de recorrer exclusivamente a uma rede de servidores baseada em PCs?
+
+O uso de mainframes é mais indicado em cenários onde há grande volume de transações simultâneas e alta necessidade de desempenho e disponibilidade, como no caso de instituições financeiras, seguradoras ou órgãos públicos. Nessas situações, o mainframe garante baixo tempo de resposta, alta confiabilidade e segurança rigorosa. Além disso, quando uma empresa já possui sistemas antigos funcionando bem no mainframe, pode ser mais eficiente mantê-lo do que substituí-lo por diversos servidores menores.
+
+⸻
+
+Alternativas ao Windows NT/2000
+
+01 - Por que companhias como a Egghead e a Earthlink estão optando por executar suas aplicações empresariais em Unix ou outros sistemas operacionais em vez do Windows NT, e em não esperar pelo Windows 2000?
+
+Essas empresas escolheram usar Unix ou sistemas semelhantes porque oferecem maior segurança, desempenho e estabilidade em operações críticas. Na época, o Windows 2000 ainda não estava disponível e gerava dúvidas sobre sua confiabilidade. O Unix, por outro lado, já era amplamente consolidado no mercado de servidores e oferecia a melhor relação custo-benefício, além de ser compatível com padrões abertos e altamente flexível, o que dispensava o risco de esperar por uma nova versão do Windows.
+
+⸻
+
+02 - Por que a Aspect Telecommunications é capaz de comprar software aplicativo com base naquilo que faz para a empresa, e não com base em qual sistema operacional ele está executado?
+
+Porque sua infraestrutura é baseada em padrões abertos e compatíveis com múltiplas plataformas. Isso significa que seus sistemas foram desenvolvidos com tecnologias que funcionam em vários sistemas operacionais, como o uso de linguagens portáveis ​​(ex: Java) e protocolos de rede padrão. Com isso, o foco da Aspect é no desempenho e na utilidade do software, independentemente do sistema operacional no qual ele roda.
+
+⸻
+
+03 - Quais estratégias de negócios a Microsoft poderia adotar para recuperar o sucesso anterior do Windows NT? O que os concorrentes da Microsoft devem para capitalizar sua oportunidade atual de negócios?
+
+Para recuperar o sucesso do Windows NT, a Microsoft poderia investir na melhoria da segurança, da estabilidade e da compatibilidade do sistema com tecnologias modernas, além de fortalecer o suporte à computação em nuvem e integração com a web. Também pode ser vantajoso adotar políticas de licenciamento mais acessíveis e estreitas para o suporte técnico.
+
+Enquanto isso, os concorrentes — como empresas que utilizam Unix ou Linux — devem aproveitar a oportunidade para destacar seus diferenciais, como menor custo, alta robustez, flexibilidade de personalização e segurança. Além disso, oferecer soluções completas com suporte técnico confiável pode trazer empresas que buscam alternativas mais eficientes e econômicas aos sistemas da Microsoft.
